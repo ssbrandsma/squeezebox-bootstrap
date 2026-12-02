@@ -68,29 +68,29 @@
       <url>http://49.12.198.91/sbstandalonebase/StandaloneBase-0.7.0-fab4.zip</url>
       <sha>94d40186bb3cba27a7155e0c404f039aa34338ee</sha>
     </applet>
-    <applet name="StandaloneRadio" version="0.9.20" target="baby" minTarget="7.7" maxTarget="*">
+    <applet name="StandaloneRadio" version="0.9.22" target="baby" minTarget="7.7" maxTarget="*">
       <title lang="EN">Standalone Radio</title>
-      <desc lang="EN">Standalone internet radio playback for Squeezebox Radio.</desc>
-      <changes lang="EN">Fix standby and explicit Play resume, respect other sources controls, remember the last station, and prevent local Base synchronization reconnect loops.</changes>
+      <desc lang="EN">Standalone internet radio playback for Squeezebox Radio. LMS is only needed to install the applet.</desc>
+      <changes lang="EN">Wake soft power before playing a saved preset from standby; retain repeated-underrun recovery and playback controls.</changes>
       <creator>Sjoerd Brandsma</creator>
-      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.20.zip</url>
-      <sha>2b139f6e14ba032aa9b9e47f9f4c1b038d9b4d0c</sha>
+      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.22.zip</url>
+      <sha>de0f1c4030fa1902a1c5e20a9580e12b4f77146a</sha>
     </applet>
-    <applet name="StandaloneRadio" version="0.9.20" target="fab4" minTarget="7.7" maxTarget="*">
+    <applet name="StandaloneRadio" version="0.9.22" target="fab4" minTarget="7.7" maxTarget="*">
       <title lang="EN">Standalone Radio</title>
-      <desc lang="EN">Standalone internet radio playback for Squeezebox Touch.</desc>
-      <changes lang="EN">Fix standby and explicit Play resume, respect other sources controls, remember the last station, and prevent local Base synchronization reconnect loops.</changes>
+      <desc lang="EN">Standalone internet radio playback for Squeezebox Touch. LMS is only needed to install the applet.</desc>
+      <changes lang="EN">Wake soft power before playing a saved preset from standby; retain repeated-underrun recovery and playback controls.</changes>
       <creator>Sjoerd Brandsma</creator>
-      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.20.zip</url>
-      <sha>2b139f6e14ba032aa9b9e47f9f4c1b038d9b4d0c</sha>
+      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.22.zip</url>
+      <sha>de0f1c4030fa1902a1c5e20a9580e12b4f77146a</sha>
     </applet>
-    <applet name="StandaloneRadio" version="0.9.20" target="rg35xxh" minTarget="7.7" maxTarget="*">
+    <applet name="StandaloneRadio" version="0.9.22" target="rg35xxh" minTarget="7.7" maxTarget="*">
       <title lang="EN">Standalone Radio</title>
       <desc lang="EN">Standalone internet radio playback for RG35XX H.</desc>
-      <changes lang="EN">Fix standby and explicit Play resume, respect other sources controls, remember the last station, and prevent local Base synchronization reconnect loops.</changes>
+      <changes lang="EN">Wake soft power before playing a saved preset from standby; retain repeated-underrun recovery and playback controls.</changes>
       <creator>Sjoerd Brandsma</creator>
-      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.20.zip</url>
-      <sha>2b139f6e14ba032aa9b9e47f9f4c1b038d9b4d0c</sha>
+      <url>http://49.12.198.91/sbstandalone/StandaloneRadio-0.9.22.zip</url>
+      <sha>de0f1c4030fa1902a1c5e20a9580e12b4f77146a</sha>
     </applet>
   </applets>
 </extensions>
